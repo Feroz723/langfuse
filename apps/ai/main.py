@@ -686,6 +686,8 @@ if __name__ == "__main__":
     if len(sys.argv) > 1 and sys.argv[1] == "api":
         import uvicorn
 
+import utils.transport
+import utils.session
         uvicorn.run(
             "api:app",
             host=os.getenv("AI_API_HOST", "0.0.0.0"),
